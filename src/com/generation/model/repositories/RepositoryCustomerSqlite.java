@@ -85,7 +85,6 @@ public class RepositoryCustomerSqlite {
     }
 
     public void update(Customer c) {
-        //TODO: Aggiornare
         String query = """
                 UPDATE
                     customer
